@@ -9,78 +9,78 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1280px; height: 640px; overflow: hidden; }
   body {
-    background:
-      radial-gradient(1100px 640px at 78% -10%, rgba(224,36,36,0.18), transparent 60%),
-      radial-gradient(900px 600px at 6% 120%, rgba(224,36,36,0.10), transparent 55%),
-      #0a0a0b;
+    background: #0a0a0b;
     color: #f5f5f4;
     font-family: 'Inter', system-ui, sans-serif;
     position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 96px;
   }
-  /* faint dot grid */
+
+  /* ---- portrait on the right, graded + faded into the dark panel ---- */
+  .portrait {
+    position: absolute; top: 0; right: 0;
+    width: 588px; height: 640px;
+    background: url('portrait.jpg') 50% 16% / cover no-repeat;
+    filter: contrast(1.06) saturate(0.9) brightness(0.96);
+  }
+  .portrait::after {
+    content: ""; position: absolute; inset: 0;
+    background:
+      linear-gradient(90deg, #0a0a0b 0%, rgba(10,10,11,0.88) 15%, rgba(10,10,11,0.28) 40%, rgba(10,10,11,0) 68%),
+      linear-gradient(0deg, rgba(10,10,11,0.9) 0%, rgba(10,10,11,0) 42%),
+      radial-gradient(130% 80% at 88% 18%, rgba(224,36,36,0.22), transparent 55%);
+  }
+
+  /* ---- faint dot texture on the dark side ---- */
   body::before {
-    content: "";
-    position: absolute; inset: 0;
+    content: ""; position: absolute; inset: 0; z-index: 1;
     background-image: radial-gradient(rgba(255,255,255,0.05) 1.1px, transparent 1.1px);
     background-size: 26px 26px;
-    -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 62%);
-            mask-image: linear-gradient(90deg, #000 0%, transparent 62%);
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 55%);
+            mask-image: linear-gradient(90deg, #000 0%, transparent 55%);
+  }
+  /* red glow low-left to balance the portrait's warmth */
+  body::after {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: radial-gradient(760px 520px at 2% 118%, rgba(224,36,36,0.12), transparent 55%);
+  }
+
+  .content {
+    position: absolute; inset: 0; z-index: 2;
+    padding: 0 96px;
+    display: flex; flex-direction: column; justify-content: center;
   }
   .kicker {
-    position: relative;
-    font-family: 'JetBrains Mono', monospace;
-    font-weight: 500;
-    font-size: 20px;
-    letter-spacing: 0.42em;
-    text-transform: uppercase;
-    color: #e02424;
-    margin-bottom: 30px;
+    font-family: 'JetBrains Mono', monospace; font-weight: 500;
+    font-size: 18px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: #e02424; margin-bottom: 26px;
   }
   h1 {
-    position: relative;
-    font-family: 'Playfair Display', serif;
-    font-weight: 800;
-    font-size: 132px;
-    line-height: 0.98;
-    letter-spacing: -0.015em;
+    font-family: 'Playfair Display', serif; font-weight: 800;
+    font-size: 96px; line-height: 0.98; letter-spacing: -0.015em;
+    white-space: nowrap;
   }
   h1 .dot { color: #e02424; }
   .sub {
-    position: relative;
-    margin-top: 34px;
-    font-size: 30px;
-    font-weight: 400;
-    line-height: 1.42;
-    color: #b9b9b6;
-    max-width: 830px;
+    margin-top: 28px; font-size: 27px; font-weight: 400; line-height: 1.4;
+    color: #c3c3c0; max-width: 540px;
   }
   .sub b { color: #f5f5f4; font-weight: 600; }
+  .rule { margin-top: 34px; width: 88px; height: 4px; background: #e02424; border-radius: 2px; }
   .foot {
-    position: absolute;
-    left: 96px; bottom: 54px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 20px;
-    color: #7d7d82;
+    position: absolute; left: 96px; bottom: 52px; z-index: 2;
+    font-family: 'JetBrains Mono', monospace; font-size: 19px; color: #7d7d82;
   }
   .foot .slash { color: #e02424; }
-  .rule {
-    position: absolute;
-    left: 96px; bottom: 108px;
-    width: 96px; height: 4px;
-    background: #e02424;
-    border-radius: 2px;
-  }
 </style>
 </head>
 <body>
-  <div class="kicker">Practical AI · Prompts · Tools</div>
-  <h1>Artem's Lab<span class="dot">.</span></h1>
-  <div class="sub">The LLM prompts and small tools that <b>actually work</b> - built, used, then cleaned up to share. Take them, remix them, make them yours.</div>
-  <div class="rule"></div>
+  <div class="portrait"></div>
+  <div class="content">
+    <div class="kicker">Growth-system builder · AI practitioner</div>
+    <h1>Artem's Lab<span class="dot">.</span></h1>
+    <div class="sub">I build growth systems and share the AI tools behind them - <b>the ones that actually work</b>.</div>
+    <div class="rule"></div>
+  </div>
   <div class="foot">github.com<span class="slash">/</span>ArtemD<span class="slash">/</span>artems-lab</div>
 </body>
 </html>

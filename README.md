@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Artem's Lab - practical AI prompts, experiments and small tools" width="100%">
+  <img src="assets/banner.jpg" alt="Artem's Lab - growth systems and the AI tools that actually work" width="100%">
 </p>
 
 <p align="center">
