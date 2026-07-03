@@ -1,8 +1,20 @@
-# Artem's Lab
+<p align="center">
+  <img src="assets/banner.png" alt="Artem's Lab - practical AI prompts, experiments and small tools" width="100%">
+</p>
 
-Public prompts, experiments and small tools I build for myself and clean up to share. Most of these start life inside my own agent setup and get generalised so anyone can use them — copy, remix, make them yours.
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-e02424"></a>
+  <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-1a1a1a">
+  <a href="https://daniliants.com"><img alt="More at daniliants.com" src="https://img.shields.io/badge/more-daniliants.com-1a1a1a"></a>
+</p>
 
-Built by [Artem Daniliants](https://daniliants.ventures) — growth marketing + AI automation.
+## Artem's Lab
+
+The LLM prompts and small tools that actually work - the ones I build for myself, use, then clean up to share. No hype, no demo magic, just the stuff that earns its keep.
+
+Take them, remix them, make them yours.
+
+By [Artem Daniliants](https://daniliants.com) - serial entrepreneur, technologist, AI practitioner. Based in Tallinn.
 
 ---
 
@@ -12,16 +24,20 @@ Built by [Artem Daniliants](https://daniliants.ventures) — growth marketing + 
 
 | Prompt | What it does |
 |--------|--------------|
-| [**What's On**](prompts/whats-on.md) | Turns any web-enabled chatbot into a personal "what's fun in my city" scout. Sweeps real sources for events, new places, meetups and markets, **verifies every link/date/price so nothing is invented**, scores each to your taste, and learns what you like over time. Paste-and-go; edit one config block to make it yours. |
+| [**What's On**](prompts/whats-on.md) | Turns any web-enabled chatbot into a personal "what's fun in my city" scout. Sweeps real sources for events, new places, meetups and markets, verifies every link/date/price so nothing is invented, scores each to your taste, and learns what you like over time. Paste-and-go - edit one config block to make it yours. |
 
-More coming. Watch / star the repo if you want to catch them.
+More coming. Star the repo if you want to catch them.
 
 ---
 
 ## How to use these
 
-Each prompt is a single self-contained markdown file. Open it, read the short "how to use" at the top, edit the `CONFIG` block, and paste it into your chatbot (ChatGPT, Claude, Gemini, Copilot — web browsing on). That's it.
+Each prompt is a single self-contained markdown file. Open it, read the short "how to use" at the top, edit the `CONFIG` block, and paste it into your chatbot (ChatGPT, Claude, Gemini, Copilot - with web browsing on). That's it. No install, no account, no dependency on my setup.
+
+## Contributing
+
+Found a bug, have a sharper version, or want to add your own? See [CONTRIBUTING.md](CONTRIBUTING.md) - the bar is simple: it has to actually work.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Take them, change them, ship them. Attribution appreciated but not required.
+[MIT](LICENSE). Take them, change them, ship them. Attribution is appreciated but not required.

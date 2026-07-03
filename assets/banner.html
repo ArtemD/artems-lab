@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    background:
+      radial-gradient(1100px 640px at 78% -10%, rgba(224,36,36,0.18), transparent 60%),
+      radial-gradient(900px 600px at 6% 120%, rgba(224,36,36,0.10), transparent 55%),
+      #0a0a0b;
+    color: #f5f5f4;
+    font-family: 'Inter', system-ui, sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 96px;
+  }
+  /* faint dot grid */
+  body::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1.1px, transparent 1.1px);
+    background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 62%);
+            mask-image: linear-gradient(90deg, #000 0%, transparent 62%);
+  }
+  .kicker {
+    position: relative;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: #e02424;
+    margin-bottom: 30px;
+  }
+  h1 {
+    position: relative;
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 132px;
+    line-height: 0.98;
+    letter-spacing: -0.015em;
+  }
+  h1 .dot { color: #e02424; }
+  .sub {
+    position: relative;
+    margin-top: 34px;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.42;
+    color: #b9b9b6;
+    max-width: 830px;
+  }
+  .sub b { color: #f5f5f4; font-weight: 600; }
+  .foot {
+    position: absolute;
+    left: 96px; bottom: 54px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 20px;
+    color: #7d7d82;
+  }
+  .foot .slash { color: #e02424; }
+  .rule {
+    position: absolute;
+    left: 96px; bottom: 108px;
+    width: 96px; height: 4px;
+    background: #e02424;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="kicker">Practical AI · Prompts · Tools</div>
+  <h1>Artem's Lab<span class="dot">.</span></h1>
+  <div class="sub">The LLM prompts and small tools that <b>actually work</b> - built, used, then cleaned up to share. Take them, remix them, make them yours.</div>
+  <div class="rule"></div>
+  <div class="foot">github.com<span class="slash">/</span>ArtemD<span class="slash">/</span>artems-lab</div>
+</body>
+</html>
